@@ -225,7 +225,7 @@ async function textChannel(interaction) {
 const CURLY_QUOTES = /[“”„‟«»＂〝〞〟]/g;
 
 function normalizeInstructions(line) {
-	return line.replace(CURLY_QUOTES, '"').replace(/\\"/g, '"');
+	return line.replace(CURLY_QUOTES, '"').replace(/\\"/g, '"').replace(/—/g, '--');
 }
 
 function editedTracker(tracker, line) {
